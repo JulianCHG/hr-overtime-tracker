@@ -2,6 +2,8 @@
 
 A simple Excel tool that turns a clocking-system export into a daily overtime check.
 
+> **Data notice:** All names, IDs, hours and company details in this repo are fictional sample data created for this demo. No real employee, candidate or company data is included. The tool was rebuilt from scratch to show the method, in line with data-protection practice (e.g. PDPA).
+
 > **All data in this repository is invented sample data.** The company (Harbour Plant Pte Ltd), the people (Employee A, Employee B, ...), the IDs (E001, E002, ...) and the OT limits are fictional.
 
 ## Problem
